@@ -104,7 +104,7 @@ in{
   };
   home.file."Backgrounds".source = ./config/backgrounds;
   home.file.".config/waybar".source = ./config/waybar;
-	home.file.".config/alacritty".source = ./config/alacritty;
-	home.file.".config/niri".source = ./config/niri;
+	xdg.configFile."alacritty".source = config.lib.file.mkOutOfStoreSymlink "/home/z3co/nixos-dotfiles/config/alacritty";
+	xdg.configFile."niri".source = config.lib.file.mkOutOfStoreSymlink "/home/z3co/nixos-dotfiles/config/niri";
 	xdg.configFile."nvim".source = config.lib.file.mkOutOfStoreSymlink "/home/z3co/nixos-dotfiles/config/nvim";
 }
